@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+
+<html lang="zh-Hans"><head><link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>充值交易挑战 | 专属奖励</title>
+<!-- Tailwind CSS v3 CDN -->
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'crypto-dark': '#0B0E11',
+            'crypto-card': '#181A20',
+            'crypto-teal': '#00F0FF',
+            'crypto-grey': '#848E9C',
+            'crypto-border': '#2B2F36'
+          },
+          boxShadow: {
+            'teal-glow': '0 0 15px rgba(0, 240, 255, 0.3)',
+            'inner-glow': 'inset 0 0 10px rgba(0, 240, 255, 0.1)'
+          }
+        }
+      }
+    }
+  </script>
+<!-- BEGIN: Global Styles -->
+<style data-purpose="global-styles">
+    body {
+      background-color: #0B0E11;
+      color: #EAECEF;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+    .progress-bar-bg {
+      background: rgba(255, 255, 255, 0.05);
+      height: 6px;
+      border-radius: 3px;
+      position: relative;
+    }
+    .progress-bar-fill {
+      background: #00F0FF;
+      height: 100%;
+      border-radius: 3px;
+      box-shadow: 0 0 8px #00F0FF;
+    }
+    .neon-text-glow {
+      text-shadow: 0 0 10px rgba(0, 240, 255, 0.5);
+    }
+    /* Custom scrollbar for dark theme */
+    ::-webkit-scrollbar { width: 8px; }
+    ::-webkit-scrollbar-track { background: #0B0E11; }
+    ::-webkit-scrollbar-thumb { background: #2B2F36; border-radius: 4px; }
+    ::-webkit-scrollbar-thumb:hover { background: #3B3F46; }
+  
+    @keyframes flowing-border {
+      0% { border-color: #00F0FF; box-shadow: 0 0 5px #00F0FF; }
+      50% { border-color: #0066FF; box-shadow: 0 0 15px #0066FF; }
+      100% { border-color: #00F0FF; box-shadow: 0 0 5px #00F0FF; }
+    }
+    @keyframes scanline {
+      0% { transform: translateY(-100%); }
+      100% { transform: translateY(100%); }
+    }
+    @keyframes badge-shimmer {
+      0% { box-shadow: 0 0 5px rgba(0, 240, 255, 0.3); }
+      50% { box-shadow: 0 0 20px rgba(0, 240, 255, 0.7); }
+      100% { box-shadow: 0 0 5px rgba(0, 240, 255, 0.3); }
+    }
+    .animate-flowing-border {
+      animation: flowing-border 3s infinite linear;
+    }
+    .animate-badge-glow {
+      animation: badge-shimmer 2s infinite ease-in-out;
+    }
+    .scanline-effect {
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(to bottom, transparent 0%, rgba(255,255,255,0.05) 50%, transparent 100%);
+      height: 200%;
+      pointer-events: none;
+      animation: scanline 4s infinite linear;
+      z-index: 1;
+    }
+  
+    @keyframes rainbow-running {
+      0% { background-position: 0% 50%; }
+      100% { background-position: 200% 50%; }
+    }
+    .rainbow-text-running {
+      background: linear-gradient(90deg, #ff0000, #ff7f00, #ffff00, #00ff00, #0000ff, #4b0082, #8b00ff, #ff0000);
+      background-size: 200% auto;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: rainbow-running 3s linear infinite;
+    }
+    .hero-btn-glow {
+      box-shadow: 0 0 20px rgba(0, 240, 255, 0.6), inset 0 0 10px rgba(255, 255, 255, 0.2);
+      transition: all 0.3s ease;
+    }
+    .hero-btn-glow:hover {
+      box-shadow: 0 0 35px rgba(0, 240, 255, 0.9), inset 0 0 15px rgba(255, 255, 255, 0.4);
+      transform: scale(1.05);
+    }
+  </style>
+<!-- END: Global Styles -->
+</head>
+<body class="min-h-screen pb-20"><section class="relative h-[600px] flex items-center justify-center overflow-hidden mb-12"><div class="scanline-effect"></div>
+<!-- Background with High-Quality 3D Crypto Visuals -->
+<div class="absolute inset-0 z-0">
+<img alt="Epic Crypto Trading Banner" class="w-full h-full object-cover scale-105 animate-[pulse_10s_infinite_alternate]" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDshSKQ0ZM5yM8P7HsTwkE8UU-Gr9AXglBMIb3RYhZU0z0Gp6losQvVSxrutjmwtv97F966-foH5TFvoR4iNkvEuDgPwYjzpQxNaKHEDWCApEOr-hY80B7TKvSIbo5gu6QM3x57djM7zdL8BB3gtG8_KpDg4to4MpfLPWS5x7LHk0bRcq_dLkfph5qD1XNo8K4QeaIeqfOz6pd9UIz1YUdCj-aB2nULU7_zabUV5XS-jhnHpQH0h0zDK6NrxZYpeYSJjGz8egWT20Cr"/>
+<!-- Multiple Gradient Overlays for Depth and Cinematic Look -->
+<div class="absolute inset-0 bg-gradient-to-r from-crypto-dark via-transparent to-crypto-dark opacity-60"></div>
+<div class="absolute inset-0 bg-gradient-to-b from-transparent via-crypto-dark/40 to-crypto-dark"></div>
+<!-- Subtle Animated Glowing Orbs -->
+<div class="absolute top-1/4 left-1/4 w-64 h-64 bg-crypto-teal/20 blur-[120px] rounded-full animate-pulse"></div>
+<div class="absolute bottom-1/4 right-1/4 w-96 h-96 bg-yellow-500/10 blur-[150px] rounded-full animate-pulse delay-700"></div>
+</div>
+<!-- Content Area -->
+<div class="relative z-10 max-w-6xl mx-auto px-6 text-center w-full">
+<div class="inline-flex items-center gap-2 mb-6 px-5 py-2 rounded-full bg-white/5 backdrop-blur-md border border-crypto-teal/40 text-crypto-teal text-sm font-bold tracking-widest uppercase shadow-teal-glow animate-badge-glow">
+<span class="relative flex h-2 w-2">
+<span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-crypto-teal opacity-75"></span>
+<span class="relative inline-flex rounded-full h-2 w-2 bg-crypto-teal"></span>
+</span>
+      Exclusive Crypto Rewards
+    </div>
+<h1 class="text-6xl md:text-8xl font-black mb-8 tracking-tighter text-white drop-shadow-[0_10px_10px_rgba(0,0,0,0.8)] leading-tight">
+<span class="bg-clip-text text-transparent bg-gradient-to-b from-white to-gray-400">充值交易</span><br/>
+<span class="text-white neon-text-glow">奖励挑战</span>
+</h1>
+<p class="text-2xl md:text-3xl text-crypto-grey max-w-4xl mx-auto leading-relaxed font-light tracking-wide">
+      完成任务，赢取高达 <span class="rainbow-text-running font-black text-4xl md:text-5xl mx-2 italic">6,000 USDT</span> 合约体验金
+    </p>
+<div class="mt-10">
+<button class="hero-btn-glow bg-crypto-teal text-black font-black text-xl px-16 py-5 rounded-full uppercase tracking-widest">
+    立即报名
+  </button>
+</div>
+<!-- Grand Decorative Element -->
+<div class="mt-12 flex justify-center items-center gap-4">
+<div class="h-[2px] w-16 bg-gradient-to-r from-transparent to-crypto-teal shadow-teal-glow"></div>
+<div class="h-2 w-2 rounded-full bg-crypto-teal shadow-teal-glow"></div>
+<div class="h-[2px] w-32 bg-crypto-teal shadow-teal-glow"></div>
+<div class="h-2 w-2 rounded-full bg-crypto-teal shadow-teal-glow"></div>
+<div class="h-[2px] w-16 bg-gradient-to-l from-transparent to-crypto-teal shadow-teal-glow"></div>
+</div>
+</div>
+</section>
+<!-- BEGIN: MainHeader -->
+<header class="max-w-6xl mx-auto pt-4 px-6 flex justify-end items-center">
+<div class="bg-crypto-card border border-crypto-border rounded-xl px-6 py-4 flex items-center gap-4" data-purpose="countdown-timer">
+<span class="text-crypto-grey text-sm">距离活动结束还有:</span>
+<div class="flex gap-3 font-mono text-xl text-crypto-teal font-bold tracking-widest" id="countdown">
+<span id="days">12</span><span class="text-xs self-end text-crypto-grey">天</span>
+<span id="hours">04</span><span class="text-xs self-end text-crypto-grey">时</span>
+<span id="minutes">20</span><span class="text-xs self-end text-crypto-grey">分</span>
+</div>
+</div>
+</header>
+<!-- END: MainHeader -->
+<main class="max-w-6xl mx-auto mt-12 px-6">
+<!-- BEGIN: NewUserSection -->
+<section class="mb-12" data-purpose="welcome-bonus">
+<div class="relative overflow-hidden rounded-2xl bg-gradient-to-r from-crypto-card to-zinc-900 border border-crypto-border p-8">
+<!-- Background Accent -->
+<div class="absolute -top-24 -right-24 w-64 h-64 bg-crypto-teal/10 blur-[100px] rounded-full"></div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-8">
+<div>
+<div class="inline-block px-3 py-1 bg-crypto-teal/10 text-crypto-teal text-xs font-bold rounded-full mb-4 border border-crypto-teal/20">新手专享</div>
+<h2 class="text-2xl font-bold mb-2">首充即领 20 USDT</h2>
+<p class="text-crypto-grey max-w-lg">新用户完成首次净充值 ≥ 100 USDT，即可获得 20 USDT 合约体验金奖励。</p>
+</div>
+<button class="bg-white text-black font-bold px-10 py-3 rounded-lg hover:bg-gray-200 transition-colors shadow-lg">立即领取</button>
+</div>
+</div>
+</section>
+<!-- END: NewUserSection -->
+<!-- BEGIN: MainChallengeArea -->
+<section class="bg-crypto-card border border-crypto-border rounded-2xl p-6 md:p-10 shadow-2xl animate-flowing-border" data-purpose="challenge-container" style="border-width: 2px;">
+<div class="flex items-center gap-2 mb-10">
+<h2 class="text-2xl font-bold">充值交易挑战</h2>
+<svg class="w-5 h-5 text-crypto-grey cursor-help" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" fill-rule="evenodd"></path></svg>
+</div>
+<!-- Reward Tiers Selector -->
+<div class="flex flex-wrap md:flex-nowrap justify-around mb-12 relative">
+<!-- Tier Connector Line -->
+<div class="absolute top-8 left-1/2 -translate-x-1/2 w-3/4 h-[1px] bg-crypto-border z-0 hidden md:block"></div>
+<!-- Tier 1: 50 USDT (Active) -->
+<div class="relative z-10 flex flex-col items-center group cursor-pointer">
+<div class="w-16 h-16 rounded-xl border-2 border-crypto-teal bg-crypto-card flex items-center justify-center mb-4 shadow-teal-glow transition-transform group-hover:scale-110">
+<svg class="w-8 h-8 text-crypto-teal" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<span class="text-crypto-teal font-bold neon-text-glow">50 USDT</span>
+</div>
+<!-- Tier 2: 400 USDT (Locked) -->
+<div class="relative z-10 flex flex-col items-center group opacity-50 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="w-16 h-16 rounded-xl border border-crypto-border bg-crypto-dark flex items-center justify-center mb-4 transition-transform group-hover:scale-110">
+<svg class="w-8 h-8 text-crypto-grey" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<span class="text-crypto-grey font-medium">400 USDT</span>
+</div>
+<!-- Tier 3: 6,000 USDT (Locked) -->
+<div class="relative z-10 flex flex-col items-center group opacity-50 hover:opacity-100 transition-opacity cursor-pointer">
+<div class="w-16 h-16 rounded-xl border border-crypto-border bg-crypto-dark flex items-center justify-center mb-4 transition-transform group-hover:scale-110">
+<svg class="w-8 h-8 text-crypto-grey" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M12 15v2m-6 4h12a2 2 0 002-2v-6a2 2 0 00-2-2H6a2 2 0 00-2 2v6a2 2 0 002 2zm10-10V7a4 4 0 00-8 0v4h8z" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</div>
+<span class="text-crypto-grey font-medium">6,000 USDT</span>
+</div>
+</div>
+<!-- BEGIN: TaskCards -->
+<div class="space-y-4" data-purpose="tier-tasks">
+<!-- Task 1: Net Deposit -->
+<div class="bg-crypto-dark border border-crypto-border rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="flex-1 w-full">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<span class="font-bold">净充值 ≥ 1,000 USDT</span>
+<svg class="w-4 h-4 text-crypto-grey cursor-pointer" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" fill-rule="evenodd"></path></svg>
+</div>
+<span class="text-sm text-crypto-grey">0 / 1,000</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-[0%]"></div>
+</div>
+</div>
+<button class="w-full md:w-32 py-3 bg-white text-black font-bold rounded-lg hover:bg-gray-200 transition-colors">充值</button>
+</div>
+<!-- Multiplier / Logical Divider -->
+<div class="flex justify-center items-center py-2">
+<div class="h-[1px] flex-1 bg-crypto-border"></div>
+<span class="px-4 text-crypto-grey text-xs">且</span>
+<div class="h-[1px] flex-1 bg-crypto-border"></div>
+</div>
+<!-- Task 2: Trading Volume -->
+<div class="bg-crypto-dark border border-crypto-border rounded-xl p-6 flex flex-col md:flex-row items-center gap-6">
+<div class="flex-1 w-full">
+<div class="flex justify-between items-center mb-4">
+<div class="flex items-center gap-2">
+<span class="font-bold">合约交易金额 ≥ 300,000 USDT</span>
+<svg class="w-4 h-4 text-crypto-grey cursor-pointer" fill="currentColor" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M18 10a8 8 0 11-16 0 8 8 0 0116 0zm-8-3a1 1 0 00-.867.5 1 1 0 11-1.731-1A3 3 0 0113 8a3.001 3.001 0 01-2 2.83V11a1 1 0 11-2 0v-1a1 1 0 011-1 1 1 0 100-2zm0 8a1 1 0 100-2 1 1 0 000 2z" fill-rule="evenodd"></path></svg>
+</div>
+<span class="text-sm text-crypto-grey">0 / 300,000</span>
+</div>
+<div class="progress-bar-bg">
+<div class="progress-bar-fill w-[0%]"></div>
+</div>
+</div>
+<button class="w-full md:w-32 py-3 bg-[#EBEDF0] text-black font-bold rounded-lg hover:bg-gray-300 transition-colors">交易</button>
+</div>
+</div>
+<!-- END: TaskCards -->
+</section>
+<!-- END: MainChallengeArea -->
+<!-- BEGIN: FooterTerms -->
+<section class="mb-12" data-purpose="additional-benefits">
+<div class="relative overflow-hidden rounded-2xl bg-crypto-card border border-crypto-border p-8 shadow-inner-glow">
+<!-- Decorative light effect -->
+<div class="absolute -bottom-12 -left-12 w-48 h-48 bg-yellow-500/5 blur-[80px] rounded-full"></div>
+<div class="relative z-10 flex flex-col md:flex-row justify-between items-center gap-6">
+<div class="flex-1">
+<div class="flex items-center gap-3 mb-3">
+<span class="flex h-2 w-2 rounded-full bg-yellow-500"></span>
+<h2 class="text-2xl font-bold">附加福利</h2>
+</div>
+<p class="text-crypto-grey text-lg">
+          所有符合条件的用户都可以获得额外的 
+          <span class="text-yellow-500 font-bold text-xl drop-shadow-[0_0_8px_rgba(234,179,8,0.3)]">500美元 Aibot 30天体验券</span>
+</p>
+</div>
+<div class="flex items-center">
+<div class="px-6 py-3 border border-yellow-500/30 bg-yellow-500/5 rounded-xl text-yellow-500 font-bold flex items-center gap-2">
+<span class="material-symbols-outlined">smart_toy</span>
+          Aibot Exclusive
+        </div>
+</div>
+</div>
+</div>
+</section><section class="mt-16 border-t border-crypto-border pt-12" data-purpose="terms-section">
+<h3 class="text-xl font-bold mb-6">活动条款与细则</h3>
+<div class="space-y-4">
+<details class="group bg-crypto-card/30 border border-crypto-border rounded-xl overflow-hidden" open="">
+<summary class="flex justify-between items-center p-4 cursor-pointer hover:bg-crypto-card/50 transition-colors list-none">
+<span class="font-medium">活动时间与资格</span>
+<svg class="w-5 h-5 text-crypto-grey transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</summary>
+<div class="p-4 pt-0 text-sm text-crypto-grey leading-relaxed">
+<p>1. 本次活动仅限在活动期间注册并完成身份认证的用户参加。</p>
+<p>2. 活动计算周期为 14 天，从用户点击“立即参加”按钮后开始计算。</p>
+<p>3. 净充值 = 累计充值金额 - 累计提现金额。仅计算活动期间发生的充值与提现。</p>
+</div>
+</details>
+<details class="group bg-crypto-card/30 border border-crypto-border rounded-xl overflow-hidden">
+<summary class="flex justify-between items-center p-4 cursor-pointer hover:bg-crypto-card/50 transition-colors list-none">
+<span class="font-medium">奖励发放说明</span>
+<svg class="w-5 h-5 text-crypto-grey transition-transform group-open:rotate-180" fill="none" stroke="currentColor" viewbox="0 0 24 24"><path d="M19 9l-7 7-7-7" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"></path></svg>
+</summary>
+<div class="p-4 pt-0 text-sm text-crypto-grey leading-relaxed">
+<p>1. 合约体验金将在活动结束后 7 个工作日内发放至您的合约账户。</p>
+<p>2. 合约体验金仅限用于合约交易，不可直接提取，通过合约体验金产生的收益可以提取。</p>
+<p>3. 刷单、作弊等违规行为将导致取消获奖资格。</p>
+</div>
+</details>
+</div>
+</section>
+<!-- END: FooterTerms -->
+</main>
+<!-- BEGIN: InteractiveScripts -->
+<script data-purpose="countdown-logic">
+    // Simple countdown logic simulation
+    function updateCountdown() {
+      const minutesEl = document.getElementById('minutes');
+      let min = parseInt(minutesEl.innerText);
+      if (min > 0) {
+        minutesEl.innerText = (min - 1).toString().padStart(2, '0');
+      }
+    }
+    setInterval(updateCountdown, 60000);
+  </script>
+<!-- END: InteractiveScripts -->
+</body></html>
